@@ -1,0 +1,22 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "An automated Node.js bot that forwards messages from WhatsApp groups to Messenger groups using web scraping techniques.",
+  "main": "index.js",
+  "scripts": {
+        "start": "node whatsapp-real.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "puppeteer": "^24.10.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.30.0",
+    "ws": "^8.18.2"
+  }
+}
